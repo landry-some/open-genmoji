@@ -33,7 +33,7 @@ open-genmoji leverages diffusion-based generative models and:
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/open-genmoji.git
+git clone https://github.com/landry-some/open-genmoji.git
 cd open-genmoji
 ```
 
